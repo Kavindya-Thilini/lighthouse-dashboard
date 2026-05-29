@@ -1,4 +1,4 @@
-// Run Lighthouse audit
+// Running Lighthouse audit
 async function runAudit() {
     const url = document.getElementById('urlInput').value.trim();
     if (!url) return alert('Please enter a URL');
@@ -33,7 +33,7 @@ async function runAudit() {
     }
 }
 
-// Get color class based on score
+// Getting the color class based on score
 function getScoreClass(score) {
     if (score >= 90) return 'score-green';
     if (score >= 70) return 'score-yellow';
@@ -41,7 +41,7 @@ function getScoreClass(score) {
     return 'score-red';
 }
 
-// Display scores on the dashboard
+// Displaying scores on the dashboard
 function displayScores(data) {
     document.getElementById('scoresGrid').style.display = 'grid';
 
@@ -58,7 +58,7 @@ function displayScores(data) {
     document.getElementById('bpCard').className = 'score-card ' + getScoreClass(data.bestPractices);
 }
 
-// Load audit history
+// Loading audit history
 async function loadHistory() {
     try {
         const response = await fetch('http://localhost:5000/history');
@@ -98,5 +98,5 @@ async function loadHistory() {
     }
 }
 
-// Load history on page open
+// Loading history on page open
 window.addEventListener('DOMContentLoaded', loadHistory);
