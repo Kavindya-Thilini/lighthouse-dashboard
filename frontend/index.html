@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lighthouse Dashboard — QA Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <div class="logo">🏠</div>
+        <h1>Lighthouse<span>Dashboard</span></h1>
+    </div>
+
+    <div class="scan-box">
+        <input type="text" id="urlInput" placeholder="Enter website URL..." value="https://example.com">
+        <button class="btn" id="auditBtn" onclick="runAudit()">Run Audit</button>
+    </div>
+
+    <div class="loading" id="loading">⏳ Running Lighthouse audit... This may take 15-30 seconds</div>
+
+    <div class="scores-grid" id="scoresGrid" style="display: none;">
+        <div class="score-card" id="perfCard">
+            <div class="score-circle" id="perfScore">-</div>
+            <div class="score-label">Performance</div>
+        </div>
+        <div class="score-card" id="a11yCard">
+            <div class="score-circle" id="a11yScore">-</div>
+            <div class="score-label">Accessibility</div>
+        </div>
+        <div class="score-card" id="seoCard">
+            <div class="score-circle" id="seoScore">-</div>
+            <div class="score-label">SEO</div>
+        </div>
+        <div class="score-card" id="bpCard">
+            <div class="score-circle" id="bpScore">-</div>
+            <div class="score-label">Best Practices</div>
+        </div>
+    </div>
+
+    <div class="history-panel" id="historyPanel">
+        <h3>📋 Audit History</h3>
+        <div id="historyContent">No audits yet. Run your first audit above.</div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

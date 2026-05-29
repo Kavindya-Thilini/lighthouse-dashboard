@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://example.com",
+    "date": "2026-05-29T06:29:22.242Z",
+    "performance": 100,
+    "accessibility": 96,
+    "seo": 80,
+    "bestPractices": 92
+  },
+  {
+    "url": "https://www.github.com",
+    "date": "2026-05-29T06:31:25.298Z",
+    "performance": 31,
+    "accessibility": 97,
+    "seo": 100,
+    "bestPractices": 96
+  },
+  {
+    "url": "https://www.wikipedia.org/",
+    "date": "2026-05-29T06:48:44.217Z",
+    "performance": 100,
+    "accessibility": 92,
+    "seo": 100,
+    "bestPractices": 100
+  }
+]
